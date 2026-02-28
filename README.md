@@ -1,4 +1,4 @@
-# 🎯 Uraan — CodeAI Suite
+# 🎯 Uraan — CodeAI Pakistan
 
 <div align="center">
 
